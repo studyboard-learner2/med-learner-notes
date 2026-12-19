@@ -1,0 +1,20 @@
+{
+  "title": "Anatomy and Physiology",
+  "publishedAt": 1797724424206,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "anatomy_and_physiology/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1.1 Overview of Anatomy and Physiology",
+      "path": "anatomy_and_physiology/11_overview_of_anatomy_and_physiology.md",
+      "noteCount": 4,
+      "imageCount": 4
+    }
+  ],
+  "totalNotes": 5,
+  "totalImages": 5
+}
