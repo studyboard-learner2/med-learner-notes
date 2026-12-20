@@ -1,7 +1,7 @@
 # med-learner-notes
 Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI điều khiển, chỉ để minh hoạ)
 
-**`~15 notes` · `~15 screenshots` · `3 notebooks`**
+**`~19 notes` · `~19 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -18,15 +18,16 @@ Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI đi�
 <a id="nb-anatomy_and_physiology"></a>
 ### Anatomy and Physiology
 <!-- key: anatomy_and_physiology -->
-`5 notes · 5 screenshots · 2 sections`
+`9 notes · 9 screenshots · 3 sections`
 
 <details open>
-<summary>📖 2 sections</summary>
+<summary>📖 3 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
 | [📋 Overview](anatomy_and_physiology/_overview.md) | 1 | 1 |
 | [1.1 Overview of Anatomy and Physiology](anatomy_and_physiology/11_overview_of_anatomy_and_physiology.md) | 4 | 4 |
+| [1.2 Structural Organization of the Human Body](anatomy_and_physiology/12_structural_organization_of_the_human_body.md) | 4 | 4 |
 
 </details>
 
