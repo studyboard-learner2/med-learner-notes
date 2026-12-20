@@ -1,7 +1,7 @@
 # med-learner-notes
 Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI điều khiển, chỉ để minh hoạ)
 
-**`~19 notes` · `~19 screenshots` · `3 notebooks`**
+**`~23 notes` · `~23 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -36,15 +36,16 @@ Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI đi�
 <a id="nb-chemistry_2e"></a>
 ### Chemistry 2e
 <!-- key: chemistry_2e -->
-`5 notes · 5 screenshots · 2 sections`
+`9 notes · 9 screenshots · 3 sections`
 
 <details open>
-<summary>📖 2 sections</summary>
+<summary>📖 3 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
 | [📋 Overview](chemistry_2e/_overview.md) | 1 | 1 |
 | [1.1 Chemistry in Context](chemistry_2e/11_chemistry_in_context.md) | 4 | 4 |
+| [1.3 Physical and Chemical Properties](chemistry_2e/13_physical_and_chemical_properties.md) | 4 | 4 |
 
 </details>
 
