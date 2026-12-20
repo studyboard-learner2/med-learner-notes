@@ -92,6 +92,8 @@
 
 > [!NOTE]
 > Hiểu lại thế này: anatomy là cấu trúc, physiology là chức năng, và physiology xoay quanh homeostasis, tức giữ môi trường bên trong ổn định. Ổn định ở đây không có nghĩa là các chỉ số như nhiệt độ, đường huyết đứng yên một giá trị cố định. Đó là cân bằng động, nên chúng dao động trong một khoảng sinh lý hẹp quanh một điểm chuẩn (set point). Ví dụ: người bị sốt thì thân nhiệt lệch khỏi khoảng bình thường quanh \~37°C, tức là cơ thể đang mất cân bằng. Form và function đi cùng nhau: ngón cái đối diện bốn ngón nên mới cầm nắm được. Sửa lại: neurophysiology không chỉ học về não, mà nghiên cứu cả não bộ, tủy sống và các dây thần kinh cùng sự phối hợp giữa chúng.
+>
+> Bổ sung (bài 1.2): form–function có thể nhìn theo từng tầng, từ molecule, cell, tissue, organ đến organ system, và mỗi tầng đều có cấu trúc riêng gắn với chức năng riêng.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
