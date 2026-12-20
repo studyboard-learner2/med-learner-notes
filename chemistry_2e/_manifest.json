@@ -1,6 +1,6 @@
 {
   "title": "Chemistry 2e",
-  "publishedAt": 1797735101629,
+  "publishedAt": 1797758867101,
   "sections": [
     {
       "title": "📋 Overview",
@@ -13,8 +13,14 @@
       "path": "chemistry_2e/11_chemistry_in_context.md",
       "noteCount": 4,
       "imageCount": 4
+    },
+    {
+      "title": "1.3 Physical and Chemical Properties",
+      "path": "chemistry_2e/13_physical_and_chemical_properties.md",
+      "noteCount": 4,
+      "imageCount": 4
     }
   ],
-  "totalNotes": 5,
-  "totalImages": 5
+  "totalNotes": 9,
+  "totalImages": 9
 }
