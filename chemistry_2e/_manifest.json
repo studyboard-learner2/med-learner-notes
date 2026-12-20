@@ -1,0 +1,20 @@
+{
+  "title": "Chemistry 2e",
+  "publishedAt": 1797735101629,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "chemistry_2e/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1.1 Chemistry in Context",
+      "path": "chemistry_2e/11_chemistry_in_context.md",
+      "noteCount": 4,
+      "imageCount": 4
+    }
+  ],
+  "totalNotes": 5,
+  "totalImages": 5
+}
