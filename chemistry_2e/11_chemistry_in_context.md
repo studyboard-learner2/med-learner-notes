@@ -111,7 +111,7 @@
 
 <p align="center"><kbd><img src="assets/x5aqgn2t3ns.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/7so9y.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/r8akzi3v1qc.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Miền symbolic là ngôn ngữ chuyên dụng để biểu diễn hai miền kia: ký hiệu nguyên tố, công thức, phương trình, đồ thị, hình vẽ, phép tính.
@@ -129,6 +129,8 @@
 >
 >
 > Sửa lại: ý nghĩa của ký hiệu phụ thuộc ngữ cảnh. Trong phương trình phản ứng cân bằng hay bài toán nhiệt động, H2O thường là mức mol/vĩ mô. Khi bàn về liên kết hydro hay hình học phân tử thì H2O là một phân tử đơn lẻ.
+>
+> Bổ sung (bài 1.3): biến đổi hoá học như gỉ sắt hay đốt cháy có thể viết bằng phương trình ở miền symbolic, còn biến đổi vật lý như sáp chảy chỉ đổi trạng thái nên công thức chất không đổi, ví dụ H2O rắn → H2O lỏng.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
