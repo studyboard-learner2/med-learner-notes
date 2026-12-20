@@ -1,0 +1,20 @@
+{
+  "title": "Psychology 2e",
+  "publishedAt": 1797739298004,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "psychology_2e/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1.1 What Is Psychology?",
+      "path": "psychology_2e/11_what_is_psychology.md",
+      "noteCount": 4,
+      "imageCount": 4
+    }
+  ],
+  "totalNotes": 5,
+  "totalImages": 5
+}
