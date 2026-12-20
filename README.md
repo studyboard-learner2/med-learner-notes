@@ -1,7 +1,7 @@
 # med-learner-notes
 Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI điều khiển, chỉ để minh hoạ)
 
-**`~5 notes` · `~5 screenshots` · `1 notebooks`**
+**`~10 notes` · `~10 screenshots` · `2 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -9,7 +9,7 @@ Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI đi�
 
 | Group | Notebooks |
 |:---|:---|
-| 📂 Notebooks | [Anatomy and Physiology](#nb-anatomy_and_physiology) |
+| 📂 Notebooks | [Anatomy and Physiology](#nb-anatomy_and_physiology)<br>[Chemistry 2e](#nb-chemistry_2e) |
 
 <!-- studyboard-toc:end -->
 
@@ -27,6 +27,23 @@ Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI đi�
 |---|---:|---:|
 | [📋 Overview](anatomy_and_physiology/_overview.md) | 1 | 1 |
 | [1.1 Overview of Anatomy and Physiology](anatomy_and_physiology/11_overview_of_anatomy_and_physiology.md) | 4 | 4 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
+
+<a id="nb-chemistry_2e"></a>
+### Chemistry 2e
+<!-- key: chemistry_2e -->
+`5 notes · 5 screenshots · 2 sections`
+
+<details open>
+<summary>📖 2 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [📋 Overview](chemistry_2e/_overview.md) | 1 | 1 |
+| [1.1 Chemistry in Context](chemistry_2e/11_chemistry_in_context.md) | 4 | 4 |
 
 </details>
 
