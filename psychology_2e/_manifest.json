@@ -1,6 +1,6 @@
 {
   "title": "Psychology 2e",
-  "publishedAt": 1797739298004,
+  "publishedAt": 1797826845872,
   "sections": [
     {
       "title": "📋 Overview",
@@ -13,8 +13,14 @@
       "path": "psychology_2e/11_what_is_psychology.md",
       "noteCount": 4,
       "imageCount": 4
+    },
+    {
+      "title": "1.2 History of Psychology",
+      "path": "psychology_2e/12_history_of_psychology.md",
+      "noteCount": 4,
+      "imageCount": 4
     }
   ],
-  "totalNotes": 5,
-  "totalImages": 5
+  "totalNotes": 9,
+  "totalImages": 9
 }
