@@ -31,7 +31,7 @@
 
 <p align="center"><kbd><img src="assets/ejho1rt4yp.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/mubd1t.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/ssail51o24c.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Psychology là ngành nghiên cứu khoa học về mind (tâm trí) và behavior (hành vi), và dùng scientific method để có kiến thức.
@@ -47,6 +47,8 @@
 > \- Ví dụ của mình: giả thuyết 'ngủ dưới 5 tiếng làm sinh viên y quên bài nhiều hơn', đo bằng điểm quiz hôm sau.
 >
 > \- Chỗ mình đã rõ hơn: replicate nhiều lần chỉ làm một kết quả hay một hypothesis cụ thể đáng tin hơn. Để thành theory thì còn phải phát triển thành một khung giải thích rộng, giải thích và dự đoán được nhiều hiện tượng.
+>
+> Bổ sung (bài 1.2): định nghĩa psychology là nghiên cứu khoa học về mind và behavior thực ra đi qua nhiều giai đoạn. Behaviorism của Watson bỏ mind để chỉ giữ behavior, rồi cognitive revolution đưa mind trở lại.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -60,6 +62,8 @@
 >
 > **💡 Deeper notes**
 > - Trong nghiên cứu tâm lý học thực nghiệm, việc chuyển đổi một khái niệm trừu tượng (như 'quên bài' hay 'niềm vui') thành một chỉ số cụ thể đo lường được (như 'điểm quiz' hay 'thang đo tự báo cáo') được gọi là 'thao tác hóa' (operational definition).
+
+**🔗 See also:** [Watson và behaviorism](./12_history_of_psychology.md#node-ggk4tjy)
 
 <br>
 
@@ -96,6 +100,8 @@
 >
 > **💡 Deeper notes**
 > - Để giải quyết băn khoăn của bạn: Vì trải nghiệm chủ quan (qualia/thoughts) không thể đo trực tiếp như vật chất hay năng lượng, tâm lý học khoa học sử dụng định nghĩa thao tác (operational definitions) để đo lường gián tiếp thông qua các chỉ số quan sát được như hành vi khách quan, thời gian phản ứng (reaction time), kết quả trắc nghiệm/báo cáo, và các mối tương quan thần kinh (neural correlates via fMRI, EEG).
+
+**🔗 See also:** [Pavlov và conditioned reflex](./12_history_of_psychology.md#node-owxmk8o)
 
 <br>
 
