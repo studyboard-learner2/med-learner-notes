@@ -1,7 +1,7 @@
 # med-learner-notes
 Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI điều khiển, chỉ để minh hoạ)
 
-**`~23 notes` · `~23 screenshots` · `3 notebooks`**
+**`~27 notes` · `~27 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -54,15 +54,16 @@ Ghi chú tự học Y khoa của học viên demo 2 trên StudyBoard (do AI đi�
 <a id="nb-psychology_2e"></a>
 ### Psychology 2e
 <!-- key: psychology_2e -->
-`5 notes · 5 screenshots · 2 sections`
+`9 notes · 9 screenshots · 3 sections`
 
 <details open>
-<summary>📖 2 sections</summary>
+<summary>📖 3 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
 | [📋 Overview](psychology_2e/_overview.md) | 1 | 1 |
 | [1.1 What Is Psychology?](psychology_2e/11_what_is_psychology.md) | 4 | 4 |
+| [1.2 History of Psychology](psychology_2e/12_history_of_psychology.md) | 4 | 4 |
 
 </details>
 
