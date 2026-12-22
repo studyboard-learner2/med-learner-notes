@@ -105,6 +105,8 @@
 > **💡 Deeper notes**
 > - Đoạn văn gốc có mở rộng thêm rằng mô chủ yếu gồm các tế bào tương tự nhau nhưng đôi khi có thể bao gồm một vài loại tế bào có họ hàng/liên quan phối hợp với nhau (a few related types).
 
+**🔗 See also:** [Gestalt: cái toàn thể lớn hơn tổng các phần *(Psychology 2e)*](../psychology_2e/12_history_of_psychology.md#node-unipry4)
+
 <br>
 
 <a id="node-9khj1xb"></a>
@@ -138,6 +140,8 @@
 >
 > **💡 Deeper notes**
 > - Giải đáp thắc mắc 'vì sao lòng ruột là bên ngoài': Về mặt giải phẫu và hình học tô-pô, ống tiêu hóa là một ống thông suốt mở hai đầu ra môi trường ngoài (miệng và hậu môn). Vật chất bên trong lòng ruột chưa thực sự đi vào môi trường nội bào/nội môi của cơ thể cho đến khi được biểu mô ruột hấp thu qua màng tế bào.
+
+**🔗 See also:** [Organization: các ngăn cách giữ cơ thể ổn định](./13_functions_of_human_life.md#node-vkacq8p)
 
 <br>
 
