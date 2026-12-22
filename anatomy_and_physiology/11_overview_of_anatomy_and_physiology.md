@@ -94,6 +94,8 @@
 > Hiểu lại thế này: anatomy là cấu trúc, physiology là chức năng, và physiology xoay quanh homeostasis, tức giữ môi trường bên trong ổn định. Ổn định ở đây không có nghĩa là các chỉ số như nhiệt độ, đường huyết đứng yên một giá trị cố định. Đó là cân bằng động, nên chúng dao động trong một khoảng sinh lý hẹp quanh một điểm chuẩn (set point). Ví dụ: người bị sốt thì thân nhiệt lệch khỏi khoảng bình thường quanh \~37°C, tức là cơ thể đang mất cân bằng. Form và function đi cùng nhau: ngón cái đối diện bốn ngón nên mới cầm nắm được. Sửa lại: neurophysiology không chỉ học về não, mà nghiên cứu cả não bộ, tủy sống và các dây thần kinh cùng sự phối hợp giữa chúng.
 >
 > Bổ sung (bài 1.2): form–function có thể nhìn theo từng tầng, từ molecule, cell, tissue, organ đến organ system, và mỗi tầng đều có cấu trúc riêng gắn với chức năng riêng.
+>
+> Bổ sung (bài 1.3): sáu chức năng của sự sống gồm organization, metabolism, responsiveness, movement, development và reproduction. Responsiveness như ra mồ hôi khi nóng chính là cách cơ thể giữ homeostasis.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -107,6 +109,8 @@
 >
 > **💡 Deeper notes**
 > - Về mặt sinh lý học chuyên sâu, khi bị sốt (fever), cơ thể không đơn thuần là 'mất kiểm soát' thân nhiệt mà là vùng dưới đồi chủ động điều chỉnh nâng điểm chuẩn (set point) lên mức cao hơn để chống nhiễm trùng; điều này khác với say nắng/tăng thân nhiệt (hyperthermia) - tình trạng thực sự mất cân bằng do cơ chế thải nhiệt bị quá tải.
+
+**🔗 See also:** [Chemical property và chemical change *(Chemistry 2e)*](../chemistry_2e/13_physical_and_chemical_properties.md#node-jpkrd1w)
 
 <br>
 
